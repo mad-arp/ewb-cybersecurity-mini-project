@@ -1,0 +1,45 @@
+        _,met$$$$$gg.
+     ,g$$$$$$$$$$$$$$$P.
+   ,g$$P""       """Y$$.".
+  ,$$P'              `$$$.
+',$$P       ,ggs.     `$$b:
+`d$$'     ,"'   .    $$$
+ $$P      d     ,    $$P
+ $$:      $   -    ,d$$'
+ $$;      Y._   _,d'
+ Y$$.    `.`"Y$$$$P"'
+ `$$b      "-.__
+  `Y$$b
+   `Y$$.
+     `$$b.
+       `Y$$b.
+         `"Y$b._
+             `""""marp@debian
+-----------
+OS: Debian GNU/Linux 13 (trixie) x86_64
+Host: 0585BN1 (ThinkPad L412)
+Kernel: Linux 6.12.122+deb13-amd64
+Uptime: 5 hours, 48 mins
+Packages: 3213 (dpkg), 11 (flatpak)
+Shell: bash 5.2.37
+Display (LEN40A0): 1366x768 @ 60 Hz in 14" [Built-in]
+DE: Xfce4 4.20
+WM: Xfwm4 (X11)
+WM Theme: Gruvbox-BL-LB-Dark
+Theme: Adwaita [GTK2/3/4]
+Icons: Adwaita [GTK2/3/4]
+Font: JetBrainsMono Nerd Font Propo (10pt) [GTK2/3/4]
+Cursor: Adwaita (16px)
+Terminal: opencode-pty
+CPU: Intel(R) Core(TM) i5 M 520 (4) @ 2.40 GHz
+GPU: Intel Core Processor Integrated Graphics Controller [Integrated]
+Memory: 5.29 GiB / 7.56 GiB (70%)
+Swap: 2.55 GiB / 3.78 GiB (67%)
+Disk (/): 61.39 GiB / 115.89 GiB (53%) - ext4
+Disk (/home): 128.92 GiB / 915.82 GiB (14%) - ext4
+Local IP (wlp3s0): 10.179.255.100/24
+Battery (45N1005): 99% [Charging, AC Connected]
+Locale: en_US.UTF-8
+
+                        
+                        
