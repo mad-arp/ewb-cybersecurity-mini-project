@@ -1,6 +1,6 @@
-# Nmap 7.95 scan initiated Fri Dec 25 04:30:13 2026 as: nmap --script ftp-vsftpd-backdoor -p 21 -oN ftp_vuln.txt 192.168.100.157
+# Nmap 7.95 scan initiated Fri Dec 25 04:54:28 2026 as: nmap --script ftp-vsftpd-backdoor -p 21 -oN ftp_vuln.txt 192.168.100.157
 Nmap scan report for 192.168.100.157
-Host is up (0.00048s latency).
+Host is up (0.00082s latency).
 
 PORT   STATE SERVICE
 21/tcp open  ftp
@@ -16,8 +16,8 @@ PORT   STATE SERVICE
 |       Results: uid=0(root) gid=0(root)
 |     References:
 |       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2011-2523
+|       https://www.securityfocus.com/bid/48539
 |       https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/ftp/vsftpd_234_backdoor.rb
-|       http://scarybeastsecurity.blogspot.com/2011/07/alert-vsftpd-download-backdoored.html
-|_      https://www.securityfocus.com/bid/48539
+|_      http://scarybeastsecurity.blogspot.com/2011/07/alert-vsftpd-download-backdoored.html
 
-# Nmap done at Fri Dec 25 04:30:14 2026 -- 1 IP address (1 host up) scanned in 1.23 seconds
+# Nmap done at Fri Dec 25 04:54:29 2026 -- 1 IP address (1 host up) scanned in 1.42 seconds

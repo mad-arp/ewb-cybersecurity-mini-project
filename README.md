@@ -13,14 +13,14 @@ forwarding; never bridged). No exploitation beyond the PDF's harmless `id` backd
 - `S1.png` … `S6.png` — terminal screenshots (command + real output)
 - `*.txt` — raw evidence: whois/DNS/CT recon, discovery, quick/all-port/version/script scans,
   FTP/Samba checks, whatweb/nikto, challenge services (Telnet/1524/NFS)
-- `run_scans.sh` — reproducible scan script · `build_report.py` — report generator · `VIVA_NOTES.md` — interview prep
+- `run_scans.sh` — reproducible scan script · `build_report.py` — report generator
 
 ## Reproduce
 ```bash
 export TARGET=192.168.100.157   # your Metasploitable 2 IP on the isolated network
 ./run_scans.sh
-python3 make_screenshots.py
 python3 build_report.py
 ```
 
-Trainer: Bhanu Prakash · EWB Courses · Deadline: 25 December 2026
+Student: Maddiveni Akhil Ram Prasad · AI-Powered Cybersecurity Internship - Batch 4
+Trainer: Bhanu Prakash · EWB Courses · Deadline: 31 December 2026, 11:59 PM

@@ -11,7 +11,7 @@ from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer, Table,
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 NAME = os.environ.get("STUDENT_NAME", "Maddiveni Akhil Ram Prasad")
-BATCH = os.environ.get("STUDENT_BATCH", "EWB Cybersecurity Internship")
+BATCH = os.environ.get("STUDENT_BATCH", "AI-Powered Cybersecurity Internship - Batch 4")
 DATE = "25 December 2026"
 TARGET = os.environ.get("TARGET", "see ver.txt")
 OUT = os.path.join(BASE, "Report.pdf")
@@ -95,7 +95,7 @@ story += [P("3. Scope and rules", h1),
 # 4 Method
 story += [P("4. Method and tools", h1),
  P("Phase 1 - passive reconnaissance: <font face='Courier'>whois</font>, <font face='Courier'>dig</font>, "
-   "<font face='Courier'>nslookup</font>, search-engine dork and Certificate Transparency records for nmap.org "
+   "<font face='Courier'>nslookup</font> and Certificate Transparency records for nmap.org "
    "(no packets sent to the target). Phase 2 - host discovery and scanning: <font face='Courier'>nmap -sn</font>, "
    "top-1000 scan, full <font face='Courier'>-sS -p-</font> scan, <font face='Courier'>-sV -O</font> version/OS "
    "detection and <font face='Courier'>-sC</font> default scripts. Phase 3 - vulnerability analysis: "
