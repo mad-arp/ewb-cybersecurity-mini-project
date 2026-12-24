@@ -1,0 +1,27 @@
+=== A ===
+50.116.1.184
+=== MX ===
+10 ASPMX3.GOOGLEMAIL.COM.
+1 ASPMX.L.GOOGLE.COM.
+5 ALT2.ASPMX.L.GOOGLE.COM.
+5 ALT1.ASPMX.L.GOOGLE.COM.
+10 ASPMX2.GOOGLEMAIL.COM.
+=== NS ===
+ns1.linode.com.
+ns5.linode.com.
+ns4.linode.com.
+ns2.linode.com.
+ns3.linode.com.
+=== TXT ===
+"v=spf1 a mx ptr ip4:50.116.1.184 ip6:2600:3c01::f03c:91ff:fe98:ff4e ip6:2600:3c01:e000:3e6::6d4e:7061 include:_spf.google.com ~all"
+"google-site-verification=SrtYpJGxZzMTcczZG44XtLVK-sEPit9bputDjWc0lF4"
+=== nslookup ===
+Server:		127.0.0.53
+Address:	127.0.0.53#53
+
+Non-authoritative answer:
+Name:	nmap.org
+Address: 50.116.1.184
+Name:	nmap.org
+Address: 2600:3c01:e000:3e6::6d4e:7061
+

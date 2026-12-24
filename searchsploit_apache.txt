@@ -1,0 +1,36 @@
+---------------------------------------------- ---------------------------------
+ Exploit Title                                |  Path
+---------------------------------------------- ---------------------------------
+Apache + PHP < 5.3.12 / < 5.4.2 - cgi-bin Rem | php/remote/29290.c
+Apache + PHP < 5.3.12 / < 5.4.2 - Remote Code | php/remote/29316.py
+Apache <= 2.0.64 / <= 2.2.21 mod_setenvif - I | linux/dos/41769.txt
+Apache <= 2.2.34 / <= 2.4.27 - 'Optionsbleed' | linux/webapps/42745.py
+Apache ActiveMQ < 5.14.0 - Web Shell Upload ( | jsp/remote/42283.rb
+Apache CXF < 2.5.10 / < 2.6.7 / < 2.7.4 - Den | multiple/dos/26710.txt
+Apache Friends XAMPP <= 5.6.8 - SQL Injection | php/webapps/46424.txt
+Apache Friends XAMPP <= 5.6.8 - SQL Injection | php/webapps/46424.txt
+Apache Jetspeed <= 2.3.0 - Arbitrary File Upl | jsp/remote/39643.rb
+Apache mod_ssl < 2.8.7 OpenSSL - 'OpenFuck.c' | unix/remote/21671.c
+Apache mod_ssl < 2.8.7 OpenSSL - 'OpenFuckV2. | unix/remote/47080.c
+Apache mod_ssl < 2.8.7 OpenSSL - 'OpenFuckV2. | unix/remote/764.c
+Apache OFBiz <= 9.04 - Multiple Cross-Site Sc | jsp/webapps/12330.txt
+Apache OpenMeetings 1.9.x < 3.1.0 - '.ZIP' Fi | linux/webapps/39642.txt
+Apache Roller < 5.0.2 - 'UIAction' OGNL Injec | java/remote/29859.rb
+Apache Struts 2 < 2.3.1 - Multiple Vulnerabil | multiple/webapps/18329.txt
+Apache Struts 2 < 2.3.15.1 - DefaultActionMap | jsp/remote/27135.rb
+Apache Struts 2.0.0 < 2.3.14.3 - OGNL Express | multiple/remote/38549.txt
+Apache Struts 2.0.0 <= 2.3.33 / 2.5 <= 2.5.10 | multiple/remote/44556.py
+Apache Struts < 2.3.1.2 - 'ParametersIntercep | jsp/remote/24874.rb
+Apache Struts < 2.3.14.2 - includeParams Remo | jsp/remote/25980.rb
+Apache Struts < 2.3.16.2 - ClassLoader Manipu | jsp/remote/33142.rb
+Apache Struts <= 1.3.10 / < 2.3.16.2 - ClassL | multiple/remote/41690.rb
+Apache Struts2 2.0.0 <= 2.3.15 - Prefixed Par | jsp/webapps/44583.txt
+Apache Tomcat < 5.5.17 - Remote Directory Lis | multiple/remote/2061.txt
+Apache Tomcat < 6.0.18 - 'utf8' Directory Tra | multiple/remote/6229.txt
+Apache Tomcat < 6.0.18 - 'utf8' Directory Tra | unix/remote/14489.c
+Apache Tomcat < 9.0.1 (Beta) / < 8.5.23 / < 8 | jsp/webapps/42966.py
+Apache Tomcat < 9.0.1 (Beta) / < 8.5.23 / < 8 | windows/webapps/42953.txt
+Apache Xerces-C XML Parser < 3.1.2 - Heap Buf | linux/dos/36906.txt
+Webfroot Shoutbox < 2.32 (Apache) - Local Fil | linux/remote/34.pl
+---------------------------------------------- ---------------------------------
+Shellcodes: No Results

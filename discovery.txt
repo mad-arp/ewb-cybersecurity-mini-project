@@ -1,0 +1,7 @@
+# Nmap 7.95 scan initiated Fri Dec 25 04:29:32 2026 as: nmap -sn -oN discovery.txt 192.168.100.0/24
+Nmap scan report for 192.168.100.157
+Host is up.
+MAC Address: 52:54:00:12:34:56 (QEMU virtual NIC)
+Nmap scan report for debian (192.168.100.1)
+Host is up.
+# Nmap done at Fri Dec 25 04:29:43 2026 -- 256 IP addresses (2 hosts up) scanned in 11.08 seconds

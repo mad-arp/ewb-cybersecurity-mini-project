@@ -1,0 +1,8 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp4s0           DOWN           
+wlp3s0           UP             10.179.255.100/24 2409:40f0:104a:97b4:cadf:9f6d:dd0a:9f4d/64 fe80::47a7:a8e9:15a7:bf4f/64 
+tailscale0       UNKNOWN        100.113.149.11/32 fd7a:115c:a1e0::1f37:950c/128 fe80::ecfe:707d:9112:63fe/64 
+CloudflareWARP   UNKNOWN        172.16.0.2/32 2606:4700:110:885c:7b29:71fc:f0c3:293/128 fe80::adf2:cc69:3a23:1f7f/64 
+virbr0           DOWN           192.168.122.1/24 
+virbr-lab        UP             192.168.100.1/24 
+vnet0            UNKNOWN        fe80::fc54:ff:fe12:3456/64 
